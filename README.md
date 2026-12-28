@@ -19,6 +19,7 @@ _Автор [Вячеслав Землянський](https://www.linkedin.com/i
 ## Менеджмент
 - [У сучасному світі інженерна культура глобальна](/articles/engineering-culture-is-global-uk.md)
 - [Навіщо інженерам менеджери та маркетологи?](/articles/do-engineers-really-need-managers-uk.md)
+- [Рекрутери стали зайвими в інженерних командах](/articles/recruiters-are-outdated-in-engineering-teams-uk.md)
 - [Демократія повинна стати Інженерократією, щоб вижити](/articles/engineerocracy-is-the-future-uk.md)
 - [Карго-культ технократів, або чому таблиці Excel недостатньо для реального світу](/articles/technocratic-cargo-cults-uk.md)
 - [Гуманітарне болото — бульбашка псевдознань, яке засмоктує цивілізацію](/articles/humanitarian-quagmire-uk.md)
